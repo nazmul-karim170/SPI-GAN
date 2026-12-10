@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+    <style>.b{fill:#fff;stroke:#444;stroke-width:1.5}.m{fill:#e8f0fb;stroke:#2c5aa0;stroke-width:1.6}.d{fill:#fde8e8;stroke:#c0392b;stroke-width:1.6}.o{fill:#fdf1e3;stroke:#d08400;stroke-width:1.5}.t{fill:#222}.s{fill:#555;font-size:12px}.l{stroke:#444;stroke-width:1.5;fill:none;marker-end:url(#a)}</style>
+  </defs>
+  <rect width="1000" height="300" fill="#fff"/>
+  <rect x="15" y="40" width="120" height="70" rx="8" class="b"/><text x="75" y="70" text-anchor="middle" class="t">Scene x</text><text x="75" y="90" text-anchor="middle" class="s">64x64 grayscale</text>
+  <path d="M135,75 L170,75" class="l"/>
+  <rect x="170" y="30" width="170" height="90" rx="8" class="o"/><text x="255" y="55" text-anchor="middle" class="t">Single-pixel camera</text><text x="255" y="75" text-anchor="middle" class="s">DMD patterns Φ (M x N)</text><text x="255" y="95" text-anchor="middle" class="s">y = Φx, M/N = 5%...30%</text>
+  <path d="M340,75 L375,75" class="l"/>
+  <rect x="375" y="30" width="170" height="90" rx="8" class="o"/><text x="460" y="55" text-anchor="middle" class="t">l2-norm solution</text><text x="460" y="75" text-anchor="middle" class="s">fast, noisy estimate</text><text x="460" y="95" text-anchor="middle" class="s">x̂_l2 (L2Norm_Solution)</text>
+  <path d="M545,75 L580,75" class="l"/>
+  <rect x="580" y="30" width="180" height="90" rx="8" class="m"/><text x="670" y="55" text-anchor="middle" class="t">Generator G</text><text x="670" y="75" text-anchor="middle" class="s">ResNet-like, 17 conv blocks</text><text x="670" y="95" text-anchor="middle" class="s">(14 residual)</text>
+  <path d="M760,75 L800,75" class="l"/>
+  <rect x="800" y="40" width="180" height="70" rx="8" class="b"/><text x="890" y="70" text-anchor="middle" class="t">Reconstruction x̂</text><text x="890" y="90" text-anchor="middle" class="s">one forward pass</text>
+  <path d="M890,110 L890,175" class="l"/>
+  <rect x="780" y="175" width="210" height="70" rx="8" class="d"/><text x="885" y="203" text-anchor="middle" class="t">Discriminator D</text><text x="885" y="223" text-anchor="middle" class="s">real x vs. x̂ (cross-entropy)</text>
+  <rect x="300" y="170" width="440" height="85" rx="8" fill="#fafafa" stroke="#bbb"/>
+  <text x="520" y="195" text-anchor="middle" class="t">Generator loss = pixel MSE(x̂, x)</text>
+  <text x="520" y="217" text-anchor="middle" class="t">+ perceptual loss on VGG-19 features</text>
+  <text x="520" y="239" text-anchor="middle" class="t">+ adversarial loss from D</text>
+  <path d="M780,210 L740,210" class="l"/>
+  <text x="20" y="285" class="s">Paper setup: 45,000 STL-10 unlabeled images (40k train / 3k val / 2k test), grayscale 64x64, normalized binary patterns; MSE pre-training, then adversarial training.</text>
+</svg>
