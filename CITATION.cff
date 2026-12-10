@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "SPI-GAN: Towards Single-Pixel Imaging through Generative Adversarial Network"
+type: software
+authors:
+  - family-names: Karim
+    given-names: Nazmul
+  - family-names: Rahnavard
+    given-names: Nazanin
+repository-code: "https://github.com/nazmul-karim170/SPI-GAN"
+license: MIT
+keywords: [single-pixel imaging, compressive sensing, computational imaging, generative adversarial networks]
+preferred-citation:
+  type: article
+  title: "SPI-GAN: Towards Single-Pixel Imaging through Generative Adversarial Network"
+  authors:
+    - family-names: Karim
+      given-names: Nazmul
+    - family-names: Rahnavard
+      given-names: Nazanin
+  journal: "arXiv preprint"
+  year: 2021
+  identifiers:
+    - type: other
+      value: "arXiv:2107.01330"
+  url: "https://arxiv.org/abs/2107.01330"
